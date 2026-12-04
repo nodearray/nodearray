@@ -4,7 +4,7 @@
 
 ### about
 
-I'm learning Python, building desktop apps with Electron and Supabase, and I like trying out new tools.
+I'm learning Python and C#, building desktop apps with Electron and Supabase, and I like trying out new tools.
 
 ---
 
