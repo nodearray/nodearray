@@ -22,7 +22,7 @@ I'm learning Python and C#, building desktop apps with Electron and Supabase, an
   <img src="./icons/windows.svg" alt="Windows" title="Windows" height="48">
 </p>
 
-- **language:** Python
+- **language:** Python · C#
 - **apps:** Electron · Node.js
 - **database & cloud:** Supabase · GitHub Pages
 - **devops & security:** Docker · Burp Suite
